@@ -1,0 +1,1 @@
+Original Stanford MAT files belong here. Do not modify raw files. The provided package uses the already prepared tables under data/interim/stanford49.

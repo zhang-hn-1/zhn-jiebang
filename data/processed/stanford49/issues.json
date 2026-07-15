@@ -1,0 +1,12 @@
+[
+  {
+    "severity": "info",
+    "code": "NO_TEMPERATURE",
+    "message": "Temperature is unavailable."
+  },
+  {
+    "severity": "info",
+    "code": "NO_AGING",
+    "message": "Long-term SOH labels are unavailable."
+  }
+]

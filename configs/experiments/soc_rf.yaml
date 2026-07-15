@@ -1,0 +1,7 @@
+task: soc
+dataset: stanford49
+model: random_forest
+window_length: 120
+stride: 10
+seed: 42
+split: fixed_profile_split

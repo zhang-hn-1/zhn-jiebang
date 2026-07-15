@@ -1,0 +1,39 @@
+{
+  "dataset_id": "stanford49_lfp_49ah",
+  "cell_id": "LG_Chem_LFP_49Ah_01",
+  "chemistry": "LiFePO4/graphite",
+  "manufacturer": "LG Chem",
+  "nominal_capacity_ah": 49.0,
+  "reference_capacity_ah_from_four_cc_runs": 49.856031516090276,
+  "nominal_voltage_v": 3.2,
+  "charge_cutoff_v": 3.6,
+  "discharge_cutoff_v": 2.5,
+  "current_sign": "positive=discharge, negative=charge",
+  "fixed_profile_split": {
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation": [
+      6
+    ],
+    "test": [
+      7
+    ]
+  },
+  "preferred_evaluation": "leave-one-profile-out cross-validation",
+  "schema_version": "1.0.0",
+  "supported_tasks": [
+    "soc",
+    "ecm_identification",
+    "gitt_analysis"
+  ],
+  "limitations": [
+    "single_cell",
+    "no_temperature_channel",
+    "no_long_term_aging_soh"
+  ]
+}

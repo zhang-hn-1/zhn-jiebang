@@ -1,0 +1,39 @@
+{
+  "dataset_id": "stanford49_lfp_49ah",
+  "created_at_utc": "2026-07-08T06:30:20.699595+00:00",
+  "source_dir": "/mnt/data/battery_soc_soh_one_click/data/interim/stanford49",
+  "output_dir": "/mnt/data/battery_soc_soh_one_click/data/processed/stanford49",
+  "sample_rows": null,
+  "row_counts": {
+    "timeseries": 255350,
+    "cycles": 0,
+    "pulses": 314
+  },
+  "schema_checks": {
+    "timeseries": {
+      "valid": true,
+      "missing": [],
+      "extra": []
+    },
+    "cycles": {
+      "valid": true,
+      "missing": [],
+      "extra": []
+    },
+    "pulses": {
+      "valid": true,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "outputs": {
+    "timeseries": "/mnt/data/battery_soc_soh_one_click/data/processed/stanford49/timeseries.csv.gz",
+    "pulses": "/mnt/data/battery_soc_soh_one_click/data/processed/stanford49/pulses.csv.gz",
+    "metadata": "/mnt/data/battery_soc_soh_one_click/data/processed/stanford49/metadata.json",
+    "issues": "/mnt/data/battery_soc_soh_one_click/data/processed/stanford49/issues.json"
+  },
+  "sha256": {
+    "timeseries": "990910378d376952f379638ddf43c4c1788bb43ba67109affe913702d014e41d",
+    "pulses": "6194dbf06373b8e17cea016f45999ce5de93d2bbd416ebe787cd066719a87a07"
+  }
+}

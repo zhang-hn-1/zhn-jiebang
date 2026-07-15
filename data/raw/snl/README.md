@@ -1,0 +1,1 @@
+Place local SNL LFP files here. Expected paired file names contain `timeseries` and `cycle_data`. Raw files are not included in this framework.

@@ -1,0 +1,12 @@
+figure_file,dataset_id,description,generation_script
+stanford_profile7_current.png,stanford49_lfp_49ah,Profile 7 current time series,generate_all_figures.py
+stanford_profile7_voltage.png,stanford49_lfp_49ah,Profile 7 voltage time series,generate_all_figures.py
+stanford_profile7_soc_truth.png,stanford49_lfp_49ah,Profile 7 reference SOC,generate_all_figures.py
+stanford_gitt_r0_vs_soc.png,stanford49_lfp_49ah,GITT pulse resistance versus SOC,generate_all_figures.py
+stanford_gitt_relaxed_voltage_vs_soc.png,stanford49_lfp_49ah,GITT relaxed voltage versus SOC,generate_all_figures.py
+stanford_cc_0_08_voltage_vs_soc.png,stanford49_lfp_49ah,C/12 charge and discharge voltage curves,generate_all_figures.py
+stanford_cc_0_17_voltage_vs_soc.png,stanford49_lfp_49ah,C/6 charge and discharge voltage curves,generate_all_figures.py
+stanford_profile7_soc_prediction_cc.png,stanford49_lfp_49ah,Coulomb-counting baseline on Profile 7,generate_all_figures.py
+stanford_profile7_soc_prediction_rf.png,stanford49_lfp_49ah,Random-forest baseline on Profile 7,generate_all_figures.py
+soc_baseline_rmse.png,stanford49_lfp_49ah,SOC baseline RMSE comparison,generate_all_figures.py
+registry_soc_baseline_rmse.png,registry,SOC registry RMSE comparison,generate_all_figures.py

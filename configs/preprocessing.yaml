@@ -1,0 +1,17 @@
+common:
+  output_format: csv_gzip
+  preserve_raw: true
+  schema_version: 1.0.0
+  random_seed: 42
+
+soc_windows:
+  sample_rate_hz: 1
+  window_length_s: 120
+  stride_s: 10
+  features: [voltage_v, current_a]
+  target: soc
+
+soh:
+  target: soh_capacity
+  eol_threshold: 0.8
+  reference_cycles: 5

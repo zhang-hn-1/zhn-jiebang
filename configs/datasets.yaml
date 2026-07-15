@@ -1,0 +1,22 @@
+schema_version: 1.0.0
+
+datasets:
+  stanford49:
+    dataset_id: stanford49_lfp_49ah
+    source_dir: data/interim/stanford49
+    processed_dir: data/processed/stanford49
+    current_sign: positive_discharge
+    nominal_capacity_ah: 49.0
+    reference_capacity_ah: 49.856031516090276
+    supported_tasks: [soc, gitt, ecm]
+    split_strategy: fixed_profile_and_leave_one_profile_out
+
+  snl:
+    dataset_id: snl_lfp
+    source_dir: data/raw/snl
+    processed_dir: data/processed/snl
+    chemistry_filter: LFP
+    eol_threshold: 0.8
+    reference_capacity_rule: median_first_5_valid_cycles
+    supported_tasks: [soh, rul, degradation_generalization]
+    split_strategy: cell_level_holdout

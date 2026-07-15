@@ -1,0 +1,7 @@
+task: soh
+dataset: snl
+model: random_forest
+features: [cycle_index, temperature_mean_c, charge_capacity_ah]
+target: soh_capacity
+split: cell_level_holdout
+seed: 42

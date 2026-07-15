@@ -1,0 +1,9 @@
+task: soc
+dataset: stanford49
+model: lstm
+features: [voltage_v, current_a]
+window_length: 120
+stride: 30
+hidden_size: 64
+num_layers: 2
+seed: 42
