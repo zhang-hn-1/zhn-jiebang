@@ -1,0 +1,17 @@
+{
+  "dataset": "SNL_SANDIA_CELL_TESTING_2017",
+  "chemistry": "LFP",
+  "generated_at_utc": "2026-07-08T06:38:16.730264+00:00",
+  "files_attempted": 95,
+  "files_processed": 95,
+  "files_failed": 0,
+  "timeseries_files": 62,
+  "eis_files": 33,
+  "total_unified_rows": 435467,
+  "timeseries_rows": 433334,
+  "eis_rows": 2133,
+  "cycle_summary_rows": 1614,
+  "qc_pass_files": 95,
+  "qc_review_files": 0,
+  "soh_label_policy": "SOH remains null because protocols do not provide a clean lifetime-aging label."
+}
